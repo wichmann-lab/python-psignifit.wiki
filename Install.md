@@ -1,3 +1,5 @@
+We aimed to make this clone depend on as few as possible additional packages. The standard ones we could not avoid are: Numpy, Scipy, datetime, warnings, copy and matplotlib for the plots. These packages are usually shipped with standard python distributions. All tests of the code were run in python 3.4.. 
+
 ### Downloading a ZIP File
 
 To install psignifit go to https://github.com/wichmann-lab/python-psignifit and click on the "Clone or Download" button on the right or click here: [Download ZIP](https://github.com/wichmann-lab/python-psignifit/archive/master.zip). Then unpack the ZIP file and move it to a folder on your python path or add its position to the path. 
