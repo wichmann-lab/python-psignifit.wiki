@@ -1,6 +1,6 @@
 ### Welcome to the python-psignifit 4 wiki!
 
-This wiki hosts a manual and comments on a clone of our MATLAB toolbox [psignifit 4](https://github.com/wichmann-lab/psignifit/wiki) in python. We aimed to make this clone depend on as few as possible additional packages. The standard ones we could not avoid are: Numpy, Scipy, warnings and matplotlib for the plots. All tests of the code were run in python 3.4.. 
+This wiki hosts a manual and comments on a clone of our MATLAB toolbox [psignifit 4](https://github.com/wichmann-lab/psignifit/wiki) in python. 
 
 This code was tested against the MATLAB version and yields the same results up to numerical accuracy of the optimization algorithms for all fits and confidence intervals (see [here](https://github.com/wichmann-lab/python-psignifit/wiki/tests) for details on our tests). Nonetheless this version is considerably less tested than the MATLAB version. 
 
