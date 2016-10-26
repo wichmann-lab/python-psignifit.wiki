@@ -9,4 +9,5 @@ The python versions these functions are directly loaded when you import psignifi
 The only change you may observe is that the getThreshold function always returns a tuple with the point estimate and confidence intervals. This could not be avoided as python functions are not told which of their outputs are used by the calling program. The warnings about these confidence intervals being a rough worst case approximation still applies as spelled out in detail for the MATLAB version.
 
 To get only the threshold call:
+
     ps.getThreshold(res,percentCorrect)[0]
