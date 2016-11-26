@@ -18,7 +18,7 @@ A paper describing our method in detail and showing tests for the congruency of 
 If you require additional information, or to report errors or questions please contact us: heiko.schuett@uni-tuebingen.de or felix.wichmann@uni-tuebingen.de
 
 ### Acknowledgements
-First, we would like to thank Sophie Laturnus and Ole Fortmann who made this python clone.
+First, we would like to thank Sophie Laturnus and Ole Fortmann who programmed this python clone based on our MATLAB m-files.
 
 Also, we would like to thank previous members of the Wichmann-lab who were involved in developing MCMC based methods of Bayesian inference for the psychometric function, most notably Ingo Fründ, Valentin Hänel, Frank Jäkel and Malte Kuss. 
 
