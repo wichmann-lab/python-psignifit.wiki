@@ -8,7 +8,7 @@ The relevant fields of the options dictionary are:
 
 Also the python version has the plotPrior function to show the used prior on at least the first 3 parameters. It is available using the following command:
 
-    ps.plot.plotPrior(res)
+    ps.psigniplot.plotPrior(res)
 
 To pass arbitrary hand chosen priors in python first remember that "you should know what you are doing, and everything is on your own risk" as stated in the MATLAB wiki. To pass a function as a prior use the following syntax:
 
