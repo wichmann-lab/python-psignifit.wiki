@@ -1,15 +1,15 @@
-Here we explain the basic plot functions of python-psignifit 4. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. The functions themselves are contained in the file psigniplot and are automatically imported as psignifit.plot when you import psignifit as a whole. 
+Here we explain the basic plot functions of python-psignifit 4. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. The functions themselves are contained in the file psigniplot and are automatically imported as psignifit.psigniplot when you import psignifit as a whole. 
 
 One slight complication, which comes with matplotlib is that showing the graph will mark it complete, effectively not allowing you to change it any more. To allow you to plot multiple plots into one figure or axis, we added the flag showImediate to all plot-functions. By default this is true such that the figure is immediately displayed at the end of the function. If you want to change the figure more before display, set showImediate = False. 
 
 ## plotPsych 
 This function plots the fitted psychometric function with the measured data. It takes the _result_ struct you want to plot and diverse options for the plot as input.
 
-    psignifit.plot.plotPsych(result,...)
+    psignifit.psigniplot.plotPsych(result,...)
 
 [[images/demo_001_1.png]]
 
-The following fields of the _plotOptions_ struct may be provided (the value gives the standard value):
+The following options may be provided (the value gives the standard value):
 
               dataColor      = [0, 105./255, 170./255],
               plotData       = True,
@@ -32,7 +32,7 @@ The following fields of the _plotOptions_ struct may be provided (the value give
 ## plotMarginal
 This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual _1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma_)
 
-    ps.plot.plotMarginal(result,dim,...)
+    ps.psigniplot.plotMarginal(result,dim,...)
 
 [[images/demo_005_2.png]]
 
