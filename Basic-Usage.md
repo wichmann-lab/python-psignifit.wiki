@@ -44,7 +44,7 @@ You can find a complete list of the possible options [here](https://github.com/w
 _result_ is a dictionary which contains all information obtained from fitting your data. Perhaps of primary interest are the fit and the confidence intervals:
 
     result['Fit']
-    result['conf_intervals']
+    result['conf_Intervals']
 
 This gives you the basic result of your fit. The five values reported are:
 
