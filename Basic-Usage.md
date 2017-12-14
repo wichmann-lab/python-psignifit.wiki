@@ -58,7 +58,7 @@ We provide some basic plotting of the psychometric function and the posterior wi
 
 For example, running 
 
-    ps.plot.plotPsych(result)
+    ps.psigniplot.plotPsych(result)
 
 plots the psychometric function given the data and options as provided and set above:
 
