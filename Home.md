@@ -4,6 +4,8 @@ This wiki hosts a manual and comments on our python clone of our MATLAB toolbox 
 
 This code was tested against the MATLAB version and yields the same results up to numerical accuracy of the optimization algorithms for all fits and credible intervals (see [here](https://github.com/wichmann-lab/python-psignifit/wiki/tests) for details on our tests). However, this version is considerably less tested than the original MATLAB version. 
 
+The python version exclusively supports python 3. In this we follow the whole numpy/scipy etc. environment, which is scheduled to stop supporting python 2 soon.
+
 ### Where to start?
 First, [install](https://github.com/wichmann-lab/python-psignifit/wiki/Install) the toolbox.
 
