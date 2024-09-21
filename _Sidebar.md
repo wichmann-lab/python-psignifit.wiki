@@ -1,2 +1,0 @@
-# My menu
-* [Home][home]
